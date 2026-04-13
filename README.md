@@ -86,22 +86,11 @@ Loss         : Categorical Crossentropy
 
 | Model | Accuracy | Macro F1 |
 |---|---|---|
-| InceptionV3 | - | - |
-| ResNet50 | - | - |
-| MobileNetV2 | - | - |
-| VGG16 | - | - |
-| SimpleCNN | - | - |
-
-> Results will be updated after full training run.
-
----
-
-## 🖼️ Sample Predictions
-
-The notebook generates a 3×4 grid of sample predictions showing:
-- ✅ **Green border** — correct prediction
-- ❌ **Red border** — wrong prediction
-- True label, predicted label, and confidence %
+| InceptionV3 | 0.918 | 0.913 |
+| ResNet50 | 0.514 | 0.468 |
+| MobileNetV2 | 0.905 | 0.898 |
+| VGG16 | 0.929 | 0.920 |
+| SimpleCNN | 0.738 | 0.730  |
 
 ---
 
